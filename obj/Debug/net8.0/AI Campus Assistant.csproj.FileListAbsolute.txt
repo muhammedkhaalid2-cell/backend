@@ -1,0 +1,8 @@
+C:\Users\abd alrhman\Documents\backend\Al_Campus_Assistant-main\obj\Debug\net8.0\AI Campus Assistant.csproj.AssemblyReference.cache
+C:\Users\abd alrhman\Documents\backend\Al_Campus_Assistant-main\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\abd alrhman\Documents\backend\Al_Campus_Assistant-main\obj\Debug\net8.0\AI Campus Assistant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abd alrhman\Documents\backend\Al_Campus_Assistant-main\obj\Debug\net8.0\AI Campus Assistant.AssemblyInfoInputs.cache
+C:\Users\abd alrhman\Documents\backend\Al_Campus_Assistant-main\obj\Debug\net8.0\AI Campus Assistant.AssemblyInfo.cs
+C:\Users\abd alrhman\Documents\backend\Al_Campus_Assistant-main\obj\Debug\net8.0\AI Campus Assistant.csproj.CoreCompileInputs.cache
+C:\Users\abd alrhman\Documents\backend\Al_Campus_Assistant-main\obj\Debug\net8.0\AI Campus Assistant.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\abd alrhman\Documents\backend\Al_Campus_Assistant-main\obj\Debug\net8.0\AI Campus Assistant.MvcApplicationPartsAssemblyInfo.cache

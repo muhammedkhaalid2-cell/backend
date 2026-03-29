@@ -1,0 +1,6 @@
+@AlCampusAssistant_HostAddress = http://localhost:5113
+
+GET {{AlCampusAssistant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
